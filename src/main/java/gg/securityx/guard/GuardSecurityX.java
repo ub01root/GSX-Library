@@ -110,7 +110,7 @@ public final class GuardSecurityX {
     JsonNode root = MAPPER.readTree(response.body());
     List<ProviderInfo> out = new ArrayList<>();
     for (JsonNode node : root.path("providers")) {
-      out.add(MAPPER.readValue(node, ProviderInfo.class));
+      out.add(MAPPER.treeToValue(node, ProviderInfo.class));
     }
     return out;
   }
