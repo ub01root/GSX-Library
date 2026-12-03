@@ -1,6 +1,7 @@
 # Guard SecurityX API (Java client)
 
-[![JitPack](https://img.shields.io/badge/JitPack-gh-181717?style=flat-square)](https://jitpack.io)
+[![JitPack](https://img.shields.io/badge/JitPack-gh-181717?style=flat-square)](https://jitpack.io) [![](https://jitpack.io/v/ub01root/GSX-Library.svg)](https://jitpack.io/#ub01root/GSX-Library)
+
 
 Java client for the [Guard SecurityX](https://guard.securityx.sbs) anti-VPN check API
 (System Anti-VPN Global).
